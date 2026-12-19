@@ -1,4 +1,4 @@
-module 4bit_adder(
+module adder_4bit(
     input [3:0] a,
     input [3:0] b,
     input  cin,
@@ -16,7 +16,7 @@ module tb;
     wire [3:0] sum;
     wire cout;
 
-    4bit_adder uut(
+    adder_4bit uut(
         .a(a),
         .b(b),
         .cin(cin),
