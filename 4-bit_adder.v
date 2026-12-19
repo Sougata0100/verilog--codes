@@ -27,7 +27,7 @@ module tb;
     initial begin
         $dumpfile("wave.vcd");
         $dumpvars(0, tb);
-        $monitor("Time=%0t | a=%b b=%b cin=%b | sum=%b cout=%b", %time, a, b, cin, sum, cout);
+        $monitor("Time=%0t | a=%b b=%b cin=%b | sum=%b cout=%b", $time, a, b, cin, sum, cout);
 
         a = 4'b0; b= 4'b0; cin = 0; #10;
         a = 4'b0; b= 4'b0; cin = 1; #10;
