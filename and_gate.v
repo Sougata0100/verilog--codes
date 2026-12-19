@@ -15,4 +15,4 @@ module tb;
         a = 1; b = 1; #10;
         $finish;
     end
-endmoduleS
+endmodule
