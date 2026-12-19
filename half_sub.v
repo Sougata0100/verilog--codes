@@ -1,7 +1,7 @@
 module half_sub(
     input a,
     input b,
-    opuput diff,
+    output diff,
     output bout
 );
 
