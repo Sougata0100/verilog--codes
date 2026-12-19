@@ -1,8 +1,8 @@
-module 4bit_adder (
+module 4bit_adder(
     input [3:0] a,
     input [3:0] b,
     input  cin,
-    optput [3:0] sum,
+    output [3:0] sum,
     output cout
 );
 
