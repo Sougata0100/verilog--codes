@@ -26,14 +26,10 @@ module tb;
         $dumpvars(0,tb);
         $display("Time=%0t, a=%b, b=%b, bin=%b, diff=%b, bout=%b", $time, a,b,bin,diff,bout);
 
-        a=0; b=0; bin=0; #10;
-        a=0; b=0; bin=1; #10;
-        a=0; b=1; bin=0; #10;
-        a=0; b=1; bin=1; #10;
-        a=1; b=0; bin=0; #10;
-        a=1; b=0; bin=1; #10;
-        a=1; b=1; bin=0; #10;
-        a=1; b=1; bin=1; #10;
+        for (i = 0; i < 8; i = i + 1) begin
+        {a, b, bin} = i[2:0]; // <-- Make sure this line is inside the loop!
+        #10;
+        end
         $finish;
     end
     endmodule
