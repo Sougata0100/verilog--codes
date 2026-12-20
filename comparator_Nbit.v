@@ -44,8 +44,8 @@ parameter N = 4;
         $dumpvars(0, tb);
         $monitor("Time=%0t, a=%b, b=%b, gt=%b, lt=%b, eq=%b", $time, a, b, gt, lt, eq);
 
-        for(i=0; i<16; i = i+1)begin
-            {a,b} = i[7:0];
+        for(i=0; i<(1<<(N*2)); i = i+1)begin
+            {a,b} = i;
             #10;
         end
         $finish;
