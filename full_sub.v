@@ -25,7 +25,7 @@ module tb;
     initial begin
         $dumpfile("full_sub.vcd");
         $dumpvars(0,tb);
-        $display("Time=%0t, a=%b, b=%b, bin=%b, diff=%b, bout=%b", $time, a,b,bin,diff,bout);
+        $monitor("Time=%0t, a=%b, b=%b, bin=%b, diff=%b, bout=%b", $time, a,b,bin,diff,bout);
 
         for (i = 0; i < 8; i = i + 1) begin
             {a, b, bin} = i[2:0]; // <-- Make sure this line is inside the loop!
