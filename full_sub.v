@@ -18,13 +18,13 @@ module tb;
         .b(b),
         .bin(bin),
         .diff(diff),
-        .bout(bout),
+        .bout(bout)
     );
 
     initial begin
         $dumpfile("full_sub.vcd");
-        $dumpvars(0,tb),
-        $display("time=%0t, a=%b, b=%b, bin=%b, diff=%b, bout=%b", $time, a,b,bin,diff,bout);
+        $dumpvars(0,tb);
+        $display("Time=%0t, a=%b, b=%b, bin=%b, diff=%b, bout=%b", $time, a,b,bin,diff,bout);
 
         a=0; b=0; bin=0; #10;
         a=0; b=0; bin=1; #10;
@@ -37,4 +37,4 @@ module tb;
         $finish;
     end
     endmodule
-    
+
