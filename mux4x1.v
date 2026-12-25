@@ -25,6 +25,7 @@ mux4x1 uut(
     .c(c),
     .d(d),
     .sel(sel)
+    .y(y)
 );
 
 initial begin
