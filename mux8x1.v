@@ -32,8 +32,17 @@ module tb;
         $dumpvars(0,tb);
         $monitor("$Time = %0t, in=%b, sel=%b, y=%b", $time, in, sel, y);
 
-        for(i=0; i<64; i=i+1)begin
-            {sel,in}= i[10:0];
+        // Walking 1: y must be 1 for all 8 values of sel
+        for (i = 0; i < 8; i = i + 1) begin
+            in  = 8'b0000_0001 << i;
+            sel = i[2:0];
+            #10;
+        end
+
+// Walking 0: y must be 0 for all 8 values of sel
+        for (i = 0; i < 8; i = i + 1) begin
+            in  = ~(8'b0000_0001 << i);
+            sel = i[2:0];
             #10;
         end
         $finish;
