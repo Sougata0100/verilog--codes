@@ -5,28 +5,35 @@
 ## Current Modules
 
 ### Basic Logic Gates
-- `and_gate.v` – 2-input AND gate
-- `or_gate.v` – 2-input OR gate
+- `and_gate.v` - 2-input AND gate
 
 ### Combinational Arithmetic
-- `half_adder.v` – 1-bit Half Adder (Sum & Carry)
-- `full_adder.v` – 1-bit Full Adder (with Carry-in & Carry-out)
-- `half_sub.v` – 1-bit Half Subtractor (Difference & Borrow)
-- `full_sub.v` — 1-bit Full Subtractor (with Borrow-in & Borrow-out)
+- `half_adder.v` - 1-bit Half Adder (Sum & Carry)
+- `full_adder.v` - 1-bit Full Adder (with Carry-in & Carry-out)
+- `4-bit_adder.v` - 4-bit Adder
+- `half_sub.v` - 1-bit Half Subtractor (Difference & Borrow)
+- `full_sub.v` - 1-bit Full Subtractor (with Borrow-in & Borrow-out)
+- `sub4bit.v` - 4-bit Subtractor
 
 ### Comparators
-- `comparator_1bit.v` — 1-bit Magnitude Comparator
-- `comparator_Nbit.v` — N-bit Magnitude Comparator
+- `comparator_1bit.v` - 1-bit Magnitude Comparator
+- `comparator_Nbit.v` - N-bit Magnitude Comparator
 
 ### Multiplexers
-- `mux2x1.v` — 2:1 Multiplexer
-- `mux4x1.v` — 4:1 Multiplexer
+- `mux2x1.v` - 2:1 Multiplexer
+- `mux4x1.v` - 4:1 Multiplexer
+- `mux8x1.v` - 8:1 Multiplexer
+
+### Demultiplexers
+- `demux2x1.v` - 1:2 Demultiplexer
+- `demux4x1.v` - 1:4 Demultiplexer
 
 ## Upcoming Topics
 - [x] Full Subtractor
-- [ ] 4-bit Subtractor
+- [x] 4-bit Subtractor
 - [x] Multiplexers
-- [ ] Demultiplexers, Encoders & Decoders
+- [x] Demultiplexers
+- [ ] Encoders & Decoders
 - [ ] Testbenches for simulation verification
 - [ ] Sequential Logic (Flip-Flops, Registers, Counters)
 - [ ] Finite State Machines (FSMs)
