@@ -22,7 +22,7 @@ module tb;
     )
 
     initial begin
-        $dumpfile("mux2x1.vcd");
+        $dumpfile("2x1_mux.vcd");
         $dumpvars(0, tb);
         $monitor("time=%4t, a=%b, b=%b, sel=%b, y=%b", $time, a, b, sel, y);
 
