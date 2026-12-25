@@ -1,4 +1,4 @@
-module demux1x2(
+module demux2x1(
     input wire in,
     input wire sel,
     output wire y0,
@@ -15,7 +15,7 @@ module tb;
     wire y0, y1;
     integer i;
 
-    demux1x2 uut(
+    demux2x1 uut(
         .in(in),
         .sel(sel),
         .y0(y0),
@@ -23,7 +23,7 @@ module tb;
     );
 
     initial begin
-        $dumpfile("demux1x2.vcd");
+        $dumpfile("demux2x1.vcd");
         $dempvars(0, tb);
         $monitor("time=%4t, in=%b, sel= %b, y0=%b, y1=%b", $time,in,sel,y0,y1);
 
