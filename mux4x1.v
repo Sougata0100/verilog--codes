@@ -24,7 +24,7 @@ mux4x1 uut(
     .b(b),
     .c(c),
     .d(d),
-    .sel(sel)
+    .sel(sel),
     .y(y)
 );
 
