@@ -1,4 +1,4 @@
-module 2x1_mux(
+module mux2x1 (
     input wire a,
     input wire b,
     input wire sel,
@@ -14,7 +14,7 @@ module tb;
     wire y;
     integer i;
 
-    2x1_mux uut(
+    mux2x1 uut(
         .a(a),
         .b(b),
         .sel(sel),
@@ -22,7 +22,7 @@ module tb;
     )
 
     initial begin
-        $dumpfile("2x1_mux.vcd");
+        $dumpfile("mux2x1.vcd");
         $dumpvars(0, tb);
         $monitor("time=%4t, a=%b, b=%b, sel=%b, y=%b", $time, a, b, sel, y);
 
