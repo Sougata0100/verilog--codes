@@ -1,4 +1,4 @@
-module mux2x1 (
+module 2x1_mux(
     input wire a,
     input wire b,
     input wire sel,
@@ -14,7 +14,7 @@ module tb;
     wire y;
     integer i;
 
-    mux2x1 uut(
+    2x1_mux uut(
         .a(a),
         .b(b),
         .sel(sel),
