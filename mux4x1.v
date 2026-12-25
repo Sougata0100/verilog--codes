@@ -15,7 +15,8 @@ assign y =(sel == 2'b00) ? a:
 endmodule
 
 module tb;
-reg a, b, c, d, sel;
+reg a, b, c, d;
+reg [1:0] sel;
 wire y;
 integer i;
 
