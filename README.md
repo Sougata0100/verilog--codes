@@ -28,12 +28,23 @@
 - `demux2x1.v` - 1:2 Demultiplexer
 - `demux4x1.v` - 1:4 Demultiplexer
 
+### Encoders
+- `encoder4-2.v` - 4:2 Encoder (with testbench)
+- `encoder8-3.v` - 8:3 Encoder (with testbench)
+
+### Decoders
+- `decoder2-4.v` - 2:4 Decoder (with testbench)
+- `decoder3_8.v` - 3:8 Decoder (with testbench)
+
+### Parity Checkers
+- `parity_chk.v` - 4-bit Even/Odd Parity Checker (with testbench)
+
 ## Upcoming Topics
 - [x] Full Subtractor
 - [x] 4-bit Subtractor
 - [x] Multiplexers
 - [x] Demultiplexers
-- [ ] Encoders & Decoders
+- [x] Encoders & Decoders
 - [ ] Testbenches for simulation verification
 - [ ] Sequential Logic (Flip-Flops, Registers, Counters)
 - [ ] Finite State Machines (FSMs)
