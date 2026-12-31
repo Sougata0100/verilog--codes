@@ -2,12 +2,12 @@
 
 > **Active Repository:** Working through **120 Verilog HDL projects** from beginner combinational logic to processors, SoC blocks, and UVM verification. **Every `.v` file includes its own testbench and VCD waveform dump (`$dumpfile`) for Icarus Verilog simulation.**
 
-## Overall Progress: `10 / 120` Projects Completed (`23` Verilog files so far)
+## Overall Progress: `11 / 120` Projects Completed (`25` Verilog files so far)
 
 | Level | Focus Area | Folder | Progress |
 | :---: | :--- | :--- | :---: |
 | **1** | Getting Started (Basics) | [`level_01_basics/`](level_01_basics/) | ✅ **10 / 10** |
-| **2** | Sequential Circuits | [`level_02_sequential/`](level_02_sequential/) | 🚧 0 / 10 *(3/4 FFs)* |
+| **2** | Sequential Circuits | [`level_02_sequential/`](level_02_sequential/) | 🚧 **1 / 10** *(4-bit reg done)* |
 | **3** | FSM & Control | `level_03_fsm_control/` *(upcoming)* | 0 / 10 |
 | **4** | Arithmetic & Logic Units | `level_04_alu/` *(upcoming)* | 0 / 10 |
 | **5** | Memories & FIFO | `level_05_memories_fifo/` *(upcoming)* | 0 / 10 |
@@ -39,8 +39,8 @@ Folder: [`level_01_basics/`](level_01_basics/)
 ## Level 2 — Sequential Circuits
 Folder: [`level_02_sequential/`](level_02_sequential/)
 
-- [ ] **11** SR, D, JK, T Flip-Flop — [`SR_ff.v`](level_02_sequential/SR_ff.v), [`D_ff.v`](level_02_sequential/D_ff.v), [`JK_ff.v`](level_02_sequential/JK_ff.v) *(T Flip-Flop next)*
-- [ ] **12** Register (4-bit / 8-bit)
+- [x] **11** SR, D, JK, T Flip-Flop — [`SR_ff.v`](level_02_sequential/SR_ff.v), [`D_ff.v`](level_02_sequential/D_ff.v), [`JK_ff.v`](level_02_sequential/JK_ff.v), [`T_ff.v`](level_02_sequential/T_ff.v)
+- [ ] **12** Register (4-bit / 8-bit) — [`4bit_register.v`](level_02_sequential/4bit_register.v) *(8-bit next)*
 - [ ] **13** Shift Register (SISO, SIPO, PISO, PIPO)
 - [ ] **14** Ring Counter
 - [ ] **15** Johnson Counter
