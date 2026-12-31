@@ -1,53 +1,174 @@
-# Verilog Codes
+# Verilog Codes — 12-Level Hands-On Roadmap
 
-> **Active Repository:** Updated regularly with new Verilog HDL designs as I practice and build digital circuits from fundamentals to complex modules. **Every file includes its own testbench and VCD waveform dump (`$dumpfile`) for Icarus Verilog simulation.**
+> **Active Repository:** Working through **120 Verilog HDL projects** from beginner combinational logic to processors, SoC blocks, and UVM verification. **Every `.v` file includes its own testbench and VCD waveform dump (`$dumpfile`) for Icarus Verilog simulation.**
 
-## Current Modules
+## Overall Progress: `10 / 120` Projects Completed (`20` Verilog files in Level 1)
 
-### Basic Logic Gates
-- `and_gate.v` - 2-input AND gate
+| Level | Focus Area | Folder | Progress |
+| :---: | :--- | :--- | :---: |
+| **1** | Getting Started (Basics) | [`level_01_basics/`](level_01_basics/) | ✅ **10 / 10** |
+| **2** | Sequential Circuits | `level_02_sequential/` *(upcoming)* | 0 / 10 |
+| **3** | FSM & Control | `level_03_fsm_control/` *(upcoming)* | 0 / 10 |
+| **4** | Arithmetic & Logic Units | `level_04_alu/` *(upcoming)* | 0 / 10 |
+| **5** | Memories & FIFO | `level_05_memories_fifo/` *(upcoming)* | 0 / 10 |
+| **6** | Data Processing | `level_06_data_processing/` *(upcoming)* | 0 / 10 |
+| **7** | Interfaces & Communication | `level_07_interfaces/` *(upcoming)* | 0 / 10 |
+| **8** | Signal Processing | `level_08_signal_processing/` *(upcoming)* | 0 / 10 |
+| **9** | Processor & System Designs | `level_09_processor_systems/` *(upcoming)* | 0 / 10 |
+| **10** | SoC Building Blocks | `level_10_soc_blocks/` *(upcoming)* | 0 / 10 |
+| **11** | Advanced Projects | `level_11_advanced/` *(upcoming)* | 0 / 10 |
+| **12** | Verification Projects | `level_12_verification/` *(upcoming)* | 0 / 10 |
 
-### Combinational Arithmetic
-- `half_adder.v` - 1-bit Half Adder (Sum & Carry)
-- `full_adder.v` - 1-bit Full Adder (with Carry-in & Carry-out)
-- `4-bit_adder.v` - 4-bit Adder
-- `half_sub.v` - 1-bit Half Subtractor (Difference & Borrow)
-- `full_sub.v` - 1-bit Full Subtractor (with Borrow-in & Borrow-out)
-- `sub4bit.v` - 4-bit Subtractor
+---
 
-### Comparators
-- `comparator_1bit.v` - 1-bit Magnitude Comparator
-- `comparator_Nbit.v` - N-bit Magnitude Comparator
+## Level 1 — Getting Started (Basics) ✅
+Folder: [`level_01_basics/`](level_01_basics/)
 
-### Multiplexers
-- `mux2x1.v` - 2:1 Multiplexer
-- `mux4x1.v` - 4:1 Multiplexer
-- `mux8x1.v` - 8:1 Multiplexer
+- [x] **01** Half Adder — [`half_adder.v`](level_01_basics/half_adder.v)
+- [x] **02** Full Adder — [`full_adder.v`](level_01_basics/full_adder.v)
+- [x] **03** 4-bit Adder — [`4-bit_adder.v`](level_01_basics/4-bit_adder.v)
+- [x] **04** Subtractor — [`half_sub.v`](level_01_basics/half_sub.v), [`full_sub.v`](level_01_basics/full_sub.v), [`sub4bit.v`](level_01_basics/sub4bit.v)
+- [x] **05** Comparator (1-bit / N-bit) — [`comparator_1bit.v`](level_01_basics/comparator_1bit.v), [`comparator_Nbit.v`](level_01_basics/comparator_Nbit.v)
+- [x] **06** Multiplexer (2:1, 4:1, 8:1) — [`mux2x1.v`](level_01_basics/mux2x1.v), [`mux4x1.v`](level_01_basics/mux4x1.v), [`mux8x1.v`](level_01_basics/mux8x1.v)
+- [x] **07** Demultiplexer (1:2, 1:4) — [`demux2x1.v`](level_01_basics/demux2x1.v), [`demux4x1.v`](level_01_basics/demux4x1.v)
+- [x] **08** Encoder (4-to-2, 8-to-3) — [`encoder4-2.v`](level_01_basics/encoder4-2.v), [`encoder8-3.v`](level_01_basics/encoder8-3.v)
+- [x] **09** Decoder (2-to-4, 3-to-8) — [`decoder2-4.v`](level_01_basics/decoder2-4.v), [`decoder3_8.v`](level_01_basics/decoder3_8.v)
+- [x] **10** Parity Generator / Checker — [`parity_gen.v`](level_01_basics/parity_gen.v), [`parity_chk.v`](level_01_basics/parity_chk.v)
+- *Bonus warm-up:* 2-input AND Gate — [`and_gate.v`](level_01_basics/and_gate.v)
 
-### Demultiplexers
-- `demux2x1.v` - 1:2 Demultiplexer
-- `demux4x1.v` - 1:4 Demultiplexer
+## Level 2 — Sequential Circuits
+- [ ] **11** SR, D, JK, T Flip-Flop
+- [ ] **12** Register (4-bit / 8-bit)
+- [ ] **13** Shift Register (SISO, SIPO, PISO, PIPO)
+- [ ] **14** Ring Counter
+- [ ] **15** Johnson Counter
+- [ ] **16** Up Counter
+- [ ] **17** Down Counter
+- [ ] **18** Up/Down Counter
+- [ ] **19** Mod-N Counter
+- [ ] **20** BCD Counter
 
-### Encoders
-- `encoder4-2.v` - 4:2 Encoder
-- `encoder8-3.v` - 8:3 Encoder
+## Level 3 — FSM & Control
+- [ ] **21** Moore FSM (Sequence Detector)
+- [ ] **22** Mealy FSM (Sequence Detector)
+- [ ] **23** Vending Machine Controller
+- [ ] **24** Traffic Light Controller
+- [ ] **25** Elevator Controller
+- [ ] **26** Washing Machine Controller
+- [ ] **27** UART Controller (Basic)
+- [ ] **28** SPI Master (Basic)
+- [ ] **29** I²C Master (Basic)
+- [ ] **30** Timer / Watchdog
 
-### Decoders
-- `decoder2-4.v` - 2:4 Decoder
-- `decoder3_8.v` - 3:8 Decoder
+## Level 4 — Arithmetic & Logic Units
+- [ ] **31** Arithmetic Logic Unit (ALU)
+- [ ] **32** Carry Look-Ahead Adder
+- [ ] **33** Carry Select Adder
+- [ ] **34** Booth Multiplier
+- [ ] **35** Array Multiplier
+- [ ] **36** Wallace Tree Multiplier
+- [ ] **37** Restoring Divider
+- [ ] **38** Non-Restoring Divider
+- [ ] **39** CORDIC (Sine / Cosine)
+- [ ] **40** Barrel Shifter
 
-### Parity Checkers
-- `parity_chk.v` - 4-bit Even/Odd Parity Checker
+## Level 5 — Memories & FIFO
+- [ ] **41** SRAM (Single-Port)
+- [ ] **42** Dual-Port RAM
+- [ ] **43** ROM (Program Memory)
+- [ ] **44** Register File
+- [ ] **45** Synchronous FIFO
+- [ ] **46** Asynchronous FIFO
+- [ ] **47** LIFO (Stack)
+- [ ] **48** First-Word Fall-Through FIFO
+- [ ] **49** Memory Arbiter
+- [ ] **50** Memory with Byte-Enable
 
-## Upcoming Topics
-- [x] Full Subtractor
-- [x] 4-bit Subtractor
-- [x] Multiplexers
-- [x] Demultiplexers
-- [x] Encoders & Decoders
-- [x] Testbenches for simulation verification
-- [ ] Sequential Logic (Flip-Flops, Registers, Counters)
-- [ ] Finite State Machines (FSMs)
+## Level 6 — Data Processing
+- [ ] **51** BCD to Binary Converter
+- [ ] **52** Binary to BCD Converter
+- [ ] **53** Binary to Gray Converter
+- [ ] **54** Gray to Binary Converter
+- [ ] **55** Priority Encoder
+- [ ] **56** Priority Arbiter
+- [ ] **57** Leading Zero Counter
+- [ ] **58** Population Count (1's Count)
+- [ ] **59** Bit Reversal
+- [ ] **60** Data Serializer / Deserializer
+
+## Level 7 — Interfaces & Communication
+- [ ] **61** UART (Tx & Rx)
+- [ ] **62** SPI Master & Slave
+- [ ] **63** I²C Master & Slave
+- [ ] **64** AXI-Lite Slave (Basic)
+- [ ] **65** AXI-Lite Master (Basic)
+- [ ] **66** APB Slave
+- [ ] **67** Wishbone Interface
+- [ ] **68** Simple DMA Controller
+- [ ] **69** Bus Multiplexer
+- [ ] **70** AXI to APB Bridge
+
+## Level 8 — Signal Processing
+- [ ] **71** FIR Filter (N-tap)
+- [ ] **72** IIR Filter (Basic)
+- [ ] **73** Moving Average Filter
+- [ ] **74** DFT (Small Point, e.g., 8/16)
+- [ ] **75** FFT (Radix-2, 8/16 Point)
+- [ ] **76** MAC Unit (Multiply-Accumulate)
+- [ ] **77** Digital Correlator
+- [ ] **78** Image Convolution (3×3)
+- [ ] **79** CIC Filter
+- [ ] **80** Downsampler / Upsampler
+
+## Level 9 — Processor & System Designs
+- [ ] **81** Simple CPU (Single-Cycle)
+- [ ] **82** Multi-Cycle CPU
+- [ ] **83** 5-Stage Pipelined CPU
+- [ ] **84** RISC-V (Basic Subset)
+- [ ] **85** Instruction Fetch Unit
+- [ ] **86** Control Unit (Hardwired)
+- [ ] **87** Register File with Hazard Check
+- [ ] **88** ALU with Flags
+- [ ] **89** Data Path Design
+- [ ] **90** Cache Controller (Basic)
+
+## Level 10 — SoC Building Blocks
+- [ ] **91** SoC Top Integration (Mini)
+- [ ] **92** Timer and Interrupt Controller
+- [ ] **93** UART + SPI + I²C Integration
+- [ ] **94** Memory-Mapped I/O
+- [ ] **95** GPIO Controller
+- [ ] **96** System Bus (AXI/APB Interconnect)
+- [ ] **97** Clock Domain Crossing (CDC)
+- [ ] **98** Reset Synchronizer
+- [ ] **99** Power Gating Controller (RTL)
+- [ ] **100** SoC Verification with Testbench
+
+## Level 11 — Advanced Projects
+- [ ] **101** AES Encryption (128-bit)
+- [ ] **102** CRC Generator / Checker
+- [ ] **103** SHA-256 (RTL)
+- [ ] **104** Reed-Solomon Encoder (Basic)
+- [ ] **105** JPEG / Image Compressor (Basic)
+- [ ] **106** DDR Controller (Basic)
+- [ ] **107** Network Packet Parser
+- [ ] **108** Hardware Accelerator (Custom)
+- [ ] **109** DMA with Scatter-Gather
+- [ ] **110** Multi-Channel Data Processor
+
+## Level 12 — Verification Projects
+- [ ] **111** Testbench with Self-Checking
+- [ ] **112** Constrained Random Verification
+- [ ] **113** Functional Coverage
+- [ ] **114** Assertions (SVA)
+- [ ] **115** UVM Testbench (Basic)
+- [ ] **116** UVM for FIFO / UART
+- [ ] **117** Coverage-Driven Verification
+- [ ] **118** Verification of AXI Interface
+- [ ] **119** SoC Verification (UVM)
+- [ ] **120** Regression Test Setup
+
+---
 
 ## Tools & Environment
 - **HDL:** Verilog
@@ -58,7 +179,7 @@
 ```bash
 git clone https://github.com/Sougata0100/verilog--codes.git
 cd verilog--codes
-iverilog -o sim.vvp <file>.v
+iverilog -o sim.vvp level_01_basics/<file>.v
 vvp sim.vvp
 ```
 Each simulation generates a `.vcd` waveform file that can be opened in GTKWave:
