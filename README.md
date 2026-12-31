@@ -1,6 +1,6 @@
 # Verilog Codes
 
-> **Active Repository:** Updated regularly with new Verilog HDL designs as I practice and build digital circuits from fundamentals to complex modules.
+> **Active Repository:** Updated regularly with new Verilog HDL designs as I practice and build digital circuits from fundamentals to complex modules. **Every file includes its own testbench and VCD waveform dump (`$dumpfile`) for Icarus Verilog simulation.**
 
 ## Current Modules
 
@@ -29,15 +29,15 @@
 - `demux4x1.v` - 1:4 Demultiplexer
 
 ### Encoders
-- `encoder4-2.v` - 4:2 Encoder (with testbench)
-- `encoder8-3.v` - 8:3 Encoder (with testbench)
+- `encoder4-2.v` - 4:2 Encoder
+- `encoder8-3.v` - 8:3 Encoder
 
 ### Decoders
-- `decoder2-4.v` - 2:4 Decoder (with testbench)
-- `decoder3_8.v` - 3:8 Decoder (with testbench)
+- `decoder2-4.v` - 2:4 Decoder
+- `decoder3_8.v` - 3:8 Decoder
 
 ### Parity Checkers
-- `parity_chk.v` - 4-bit Even/Odd Parity Checker (with testbench)
+- `parity_chk.v` - 4-bit Even/Odd Parity Checker
 
 ## Upcoming Topics
 - [x] Full Subtractor
@@ -45,7 +45,7 @@
 - [x] Multiplexers
 - [x] Demultiplexers
 - [x] Encoders & Decoders
-- [ ] Testbenches for simulation verification
+- [x] Testbenches for simulation verification
 - [ ] Sequential Logic (Flip-Flops, Registers, Counters)
 - [ ] Finite State Machines (FSMs)
 
@@ -58,6 +58,10 @@
 ```bash
 git clone https://github.com/Sougata0100/verilog--codes.git
 cd verilog--codes
-iverilog -o sim.vvp <design_file>.v <testbench_file>.v
+iverilog -o sim.vvp <file>.v
 vvp sim.vvp
+```
+Each simulation generates a `.vcd` waveform file that can be opened in GTKWave:
+```bash
+gtkwave <output>.vcd
 ```
