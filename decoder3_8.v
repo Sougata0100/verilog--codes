@@ -1,5 +1,5 @@
 module decoder3_8(
-    input wire [3:0] in,
+    input wire [2:0] in,
     output wire [7:0] y
 );
 
@@ -15,7 +15,7 @@ assign y[7] = in[2] & in[1] & in[0];
 endmodule
 
 module tb;
-reg [3:0] in;
+reg [2:0] in;
 wire [7:0] y;
 integer i;
 
@@ -42,7 +42,7 @@ initial begin
     $monitor("Time=%4t | in=%b | y=%b ",$time, in, y);
 
     for( i=0; i<8; i=i+1)begin
-      in = i[3:0];
+      in = i[2:0];
       #10;
     end
     $finish;
