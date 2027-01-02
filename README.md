@@ -2,12 +2,12 @@
 
 > **Active Repository:** Working through **120 Verilog HDL projects** from beginner combinational logic to processors, SoC blocks, and UVM verification. **Every `.v` file includes its own testbench and VCD waveform dump (`$dumpfile`) for Icarus Verilog simulation.**
 
-## Overall Progress: `12 / 120` Projects Completed (`29` Verilog files so far)
+## Overall Progress: `14 / 120` Projects Completed (`31` Verilog files so far)
 
 | Level | Focus Area | Folder | Progress |
 | :---: | :--- | :--- | :---: |
 | **1** | Getting Started (Basics) | [`level_01_basics/`](level_01_basics/) | ✅ **10 / 10** |
-| **2** | Sequential Circuits | [`level_02_sequential/`](level_02_sequential/) | 🚧 **2 / 10** *(3/4 shift regs)* |
+| **2** | Sequential Circuits | [`level_02_sequential/`](level_02_sequential/) | 🚧 **4 / 10** |
 | **3** | FSM & Control | `level_03_fsm_control/` *(upcoming)* | 0 / 10 |
 | **4** | Arithmetic & Logic Units | `level_04_alu/` *(upcoming)* | 0 / 10 |
 | **5** | Memories & FIFO | `level_05_memories_fifo/` *(upcoming)* | 0 / 10 |
@@ -41,8 +41,8 @@ Folder: [`level_02_sequential/`](level_02_sequential/)
 
 - [x] **11** SR, D, JK, T Flip-Flop — [`SR_ff.v`](level_02_sequential/SR_ff.v), [`D_ff.v`](level_02_sequential/D_ff.v), [`JK_ff.v`](level_02_sequential/JK_ff.v), [`T_ff.v`](level_02_sequential/T_ff.v)
 - [x] **12** Register (4-bit / 8-bit) — [`4bit_register.v`](level_02_sequential/4bit_register.v), [`8bit_reg.v`](level_02_sequential/8bit_reg.v)
-- [ ] **13** Shift Register (SISO, SIPO, PISO, PIPO) — [`SISO.v`](level_02_sequential/SISO.v), [`SIPO.v`](level_02_sequential/SIPO.v), [`PISO.v`](level_02_sequential/PISO.v) *(PIPO next)*
-- [ ] **14** Ring Counter
+- [x] **13** Shift Register (SISO, SIPO, PISO, PIPO) — [`SISO.v`](level_02_sequential/SISO.v), [`SIPO.v`](level_02_sequential/SIPO.v), [`PISO.v`](level_02_sequential/PISO.v), [`PIPO.v`](level_02_sequential/PIPO.v)
+- [x] **14** Ring Counter — [`ring_counter.v`](level_02_sequential/ring_counter.v)
 - [ ] **15** Johnson Counter
 - [ ] **16** Up Counter
 - [ ] **17** Down Counter
@@ -253,8 +253,14 @@ Folder: [`level_02_sequential/`](level_02_sequential/)
 #### `level_02_sequential/JK_ff.v`
 ![JK_ff waveform](waveforms/JK_ff.svg)
 
+#### `level_02_sequential/PIPO.v`
+![PIPO waveform](waveforms/PIPO.svg)
+
 #### `level_02_sequential/PISO.v`
 ![PISO waveform](waveforms/PISO.svg)
+
+#### `level_02_sequential/ring_counter.v`
+![ring_counter waveform](waveforms/ring_counter.svg)
 
 #### `level_02_sequential/SIPO.v`
 ![SIPO waveform](waveforms/SIPO.svg)
